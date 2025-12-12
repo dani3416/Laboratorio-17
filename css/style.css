@@ -1,0 +1,120 @@
+/* --- Reset básico --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* --- Estilos del body --- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #e6e6ff, #f3e6ff);
+    color: #333;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+/* --- Encabezados --- */
+h1 {
+    text-align: center;
+    color: #6a0dad; /* morado intenso */
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: #9b30ff; /* violeta */
+    margin-top: 30px;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #9b30ff;
+    padding-bottom: 5px;
+}
+
+/* --- Enlaces --- */
+a {
+    color: #8a2be2; /* azul violeta */
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+a:hover {
+    text-decoration: underline;
+    color: #6a0dad;
+}
+
+/* --- Imagen --- */
+img {
+    display: block;
+    margin: 15px auto;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* --- Listas --- */
+ul, ol {
+    margin-left: 30px;
+    margin-bottom: 20px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* --- Tabla --- */
+table {
+    width: 70%;
+    margin: 0 auto 20px auto;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #6a0dad; /* bordes morados */
+    padding: 10px;
+    text-align: left;
+}
+
+/* --- Formulario --- */
+form {
+    max-width: 500px;
+    margin: 0 auto 30px auto;
+    background-color: #f3e6ff;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+}
+
+input, textarea, button {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #6a0dad;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+input:focus, textarea:focus {
+    border-color: #9b30ff;
+    outline: none;
+}
+
+button {
+    background-color: #6a0dad;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #4b0082;
+}
+
+/* --- Mensaje de respuesta --- */
+#response {
+    text-align: center;
+    font-weight: bold;
+    font-size: 18px;
+    color: #6a0dad;
+}
+
